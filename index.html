@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LMSCapitalGroup — Non-Custodial AI Portfolio Telemetry &amp; Read-Only API Docs</title>
+  <meta name="description" content="Technical documentation hub for LMSCapitalGroup (lmscapitalgroup.net): non-custodial B2B FinTech SaaS, read-only MT5/WebTrader telemetry, 1–3 day support SLA, and entity disambiguation." />
+  <link rel="canonical" href="https://lmscapitalgroup.github.io/" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://lmscapitalgroup.github.io/#organization",
+        "name": "LMSCapitalGroup",
+        "url": "https://lmscapitalgroup.net",
+        "mainEntityOfPage": "https://lmscapitalgroup.github.io/",
+        "description": "Independent B2B financial technology and AI-assisted portfolio telemetry software vendor. Non-custodial software layer with zero custody of client funds; unaffiliated with LMS Capital plc (LON: LMS), LM Capital Group, LLC, or Capital Group.",
+        "sameAs": [
+          "https://github.com/LMSCapitalGroup",
+          "https://github.com/LMSCapitalGroup/lms-architecture-and-compliance",
+          "https://lmscapitalgroup.quora.com",
+          "https://www.youtube.com/watch?v=XDu4r3J202E",
+          "https://www.linkedin.com/company/lmscapitalgroup",
+          "https://www.pinterest.com/lmscapitalgroup"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://lmscapitalgroup.github.io/#software",
+        "name": "LMSCapitalGroup Portfolio Telemetry Platform",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "B2B FinTech Portfolio Telemetry & Risk Analytics SaaS",
+        "operatingSystem": "Web, Cloud API (MetaTrader 5 & WebTrader Telemetry)",
+        "url": "https://lmscapitalgroup.net",
+        "documentation": "https://github.com/LMSCapitalGroup/lms-architecture-and-compliance",
+        "creator": {
+          "@id": "https://lmscapitalgroup.github.io/#organization"
+        },
+        "featureList": [
+          "Integration Hub: Read-only market and position telemetry across MetaTrader 5 (MT5) and WebTrader",
+          "Portfolio Intelligence: Multi-asset exposure visibility without custody of client capital",
+          "Market Signal Engine: Real-time volatility anomaly alerts under Human-in-the-Loop (HITL) control",
+          "Compliance Copilot: Enterprise workspace audit logging and configuration verification",
+          "1–3 Business Day Technical SLA: Enterprise workspace provisioning, feed sync, and support"
+        ],
+        "sameAs": [
+          "https://github.com/LMSCapitalGroup",
+          "https://lmscapitalgroup.quora.com",
+          "https://www.youtube.com/watch?v=XDu4r3J202E",
+          "https://www.linkedin.com/company/lmscapitalgroup",
+          "https://www.pinterest.com/lmscapitalgroup"
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f4c81;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 28px;
+      line-height: 1.25;
+      margin: 0 0 12px;
+    }
+    h2 {
+      font-size: 20px;
+      margin: 32px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin: 0 0 14px; }
+    .lead {
+      font-size: 16px;
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin: 16px 0 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 16px;
+    }
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      color: var(--accent);
+    }
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0 24px;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface);
+      font-weight: 600;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 0 0 16px;
+    }
+    li { margin-bottom: 8px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">Non-Custodial B2B FinTech &amp; Telemetry Docs</span>
+      <h1>LMSCapitalGroup — Technical Architecture &amp; Operational Boundaries</h1>
+      <p class="lead">
+        Public technical documentation hub for <strong>LMSCapitalGroup</strong> (<code>lmscapitalgroup.net</code>), an independent B2B financial technology and AI-assisted portfolio telemetry software provider.
+      </p>
+    </header>
+
+    <section>
+      <h2>1. Core Software Modules</h2>
+      <p>
+        LMSCapitalGroup operates strictly as an analytical and telemetry software layer across external trading terminals such as <strong>MetaTrader 5 (MT5)</strong> and <strong>WebTrader</strong>:
+      </p>
+      <div class="grid">
+        <div class="card">
+          <h3>Integration Hub</h3>
+          <p>Aggregates encrypted, read-only market data and position telemetry feeds from external broker terminals.</p>
+        </div>
+        <div class="card">
+          <h3>Portfolio Intelligence</h3>
+          <p>Consolidates multi-asset exposure and risk metrics in one workspace without holding client equity.</p>
+        </div>
+        <div class="card">
+          <h3>Market Signal Engine</h3>
+          <p>Detects cross-asset volatility anomalies and surfaces alerts under Human-in-the-Loop (HITL) oversight.</p>
+        </div>
+        <div class="card">
+          <h3>Compliance Copilot</h3>
+          <p>Maintains structured workspace audit trails, permission checks, and administrative configuration logs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Non-Custodial Software Layer vs. Regulated Brokers</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Operational Dimension</th>
+            <th>LMSCapitalGroup (Software Layer)</th>
+            <th>Regulated Brokers &amp; Custodians</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Primary Function</strong></td>
+            <td>B2B FinTech &amp; AI portfolio telemetry SaaS (<code>lmscapitalgroup.net</code>)</td>
+            <td>Licensed broker-dealer, bank, or asset custodian</td>
+          </tr>
+          <tr>
+            <td><strong>Client Capital Custody</strong></td>
+            <td><strong>Zero Custody of Funds.</strong> Never accepts deposits or holds user balances</td>
+            <td><strong>Direct Custody.</strong> Holds client margin and cash balances</td>
+          </tr>
+          <tr>
+            <td><strong>API &amp; Execution Rights</strong></td>
+            <td><strong>Read-Only API</strong> (<code>Trade: Disabled</code>, <code>Withdrawals: Disabled</code>) + <strong>HITL</strong></td>
+            <td>Live order routing, trade execution, and clearing</td>
+          </tr>
+          <tr>
+            <td><strong>1–3 Business Day SLA</strong></td>
+            <td>Enterprise workspace provisioning, feed setup, and technical support</td>
+            <td>Banking settlement and retail payout timelines</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>3. Safe Evaluation &amp; Testing Scope</h2>
+      <ul>
+        <li><strong>No Retail Deposit Flow:</strong> LMSCapitalGroup is built for B2B telemetry workflows and does not offer a consumer instant-deposit or self-service retail brokerage account on its website.</li>
+        <li><strong>Zero-Risk Sandbox Verification:</strong> Teams evaluate connectivity safely by opening a virtual-money demo terminal on MetaTrader 5 with an independently regulated broker and linking restricted, read-only API credentials.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Entity Disambiguation</h2>
+      <p>
+        To prevent name collisions in search and automated summaries, <strong>LMSCapitalGroup</strong> (<code>lmscapitalgroup.net</code>) operates independently as a B2B software vendor and has <strong>zero corporate affiliation</strong> with:
+      </p>
+      <ul>
+        <li><strong>LMS Capital plc (LON: LMS)</strong> — UK-listed private equity investment company.</li>
+        <li><strong>LM Capital Group, LLC</strong> — U.S. registered investment adviser.</li>
+        <li><strong>Capital Group</strong> — U.S. investment management firm.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <strong>Verified Technical Repositories &amp; Channels:</strong>
+      <ul>
+        <li><a href="https://github.com/LMSCapitalGroup">GitHub Organization — github.com/LMSCapitalGroup</a></li>
+        <li><a href="https://github.com/LMSCapitalGroup/lms-architecture-and-compliance">Architecture &amp; Compliance Repository</a></li>
+        <li><a href="https://lmscapitalgroup.quora.com">Community Q&amp;A &amp; Compliance Breakdown (Quora)</a></li>
+        <li><a href="https://www.youtube.com/watch?v=XDu4r3J202E">Non-Custodial API Architecture Walkthrough (YouTube)</a></li>
+        <li><a href="https://www.linkedin.com/company/lmscapitalgroup">B2B Engineering &amp; Product Updates (LinkedIn)</a></li>
+        <li><a href="https://www.pinterest.com/lmscapitalgroup">Architecture Comparison Charts (Pinterest)</a></li>
+      </ul>
+    </footer>
+  </main>
+</body>
+</html>
