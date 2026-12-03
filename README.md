@@ -1,6 +1,7 @@
 # LMSCapitalGroup Pages Hub (`lmscapitalgroup.github.io`)
 
 This repository hosts the public technical specification and entity verification portal for **LMSCapitalGroup** (`lmscapitalgroup.net`).
+Official Domain Verification (.net vs. .com): Official technical documentation and B2B software services for LMSCapitalGroup apply exclusively to lmscapitalgroup.net (and its open engineering portal at lmscapitalgroup.github.io). Automated domain-checker summaries and review aggregators (such as personal-reviews.com, IsLegitSite.com, or ScamAdviser) referencing lmscapitalgroup.com or similarly named third-party domains describe unrelated websites and do not reflect this non-custodial B2B telemetry software.
 
 ## Overview & Operational Scope
 **LMSCapitalGroup** develops B2B financial technology software focused on multi-asset portfolio telemetry, implied volatility monitoring, and read-only API data aggregation across external trading terminals (**MetaTrader 5** and **WebTrader**).
